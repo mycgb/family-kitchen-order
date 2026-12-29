@@ -1,0 +1,10 @@
+node_modules/
+dist/
+data-local/
+assets-src/
+.workbuddy/
+.wbapp_*.genie
+*.miora
+_e2e*/
+_*_profile*
+*.log
